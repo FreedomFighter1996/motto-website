@@ -2,6 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google Ads: count only outbound directions clicks -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18636702875"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18636702875');
+  document.addEventListener('click', function (event) {
+    if (!event.isTrusted || !event.target.closest('a[href^="https://www.google.com/maps/dir/"]')) return;
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18636702875/xXXJCN-kjs0dEJuJ1rZF',
+      'value': 1.0,
+      'currency': 'CAD'
+    });
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Motto · All-day breakfast on Queen West, Toronto</title>
 <meta name="description" content="All-day breakfast café at 764 Queen St W, near Trinity Bellwoods. Pistachio pancakes, cold-pressed juice, matcha and Turkish tea. Book a table or drop in. Catering and private events too.">
